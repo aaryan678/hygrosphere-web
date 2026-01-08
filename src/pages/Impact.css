@@ -1,0 +1,210 @@
+.impact-page {
+  background: var(--color-gray-50);
+  min-height: 100vh;
+}
+
+/* Users Grid - 4 items */
+.users-section {
+  background: var(--color-white);
+}
+
+.users-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spacing-md);
+}
+
+.user-card {
+  background: var(--color-gray-50);
+  border-radius: var(--radius-xl);
+  padding: var(--spacing-lg);
+  text-align: center;
+  border: 1px solid var(--color-gray-200);
+  transition: all var(--transition-base);
+}
+
+.user-card:hover {
+  background: var(--color-white);
+  border-color: var(--color-primary-blue-light);
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.user-icon {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(14, 165, 233, 0.1);
+  border-radius: var(--radius-lg);
+  margin: 0 auto var(--spacing-sm);
+}
+
+.user-card h3 {
+  font-size: var(--font-size-base);
+  color: var(--color-gray-900);
+  margin-bottom: var(--spacing-xs);
+}
+
+.user-card p {
+  font-size: var(--font-size-sm);
+  color: var(--color-gray-600);
+  margin: 0;
+}
+
+/* Buyers Grid - 3 items */
+.buyers-section {
+  background: var(--color-gray-50);
+}
+
+.buyers-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-md);
+}
+
+.buyer-card {
+  background: var(--color-white);
+  border-radius: var(--radius-xl);
+  padding: var(--spacing-lg);
+  border: 1px solid var(--color-gray-200);
+  transition: all var(--transition-base);
+}
+
+.buyer-card:hover {
+  border-color: var(--color-primary-blue);
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.buyer-header {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-sm);
+}
+
+.buyer-tag {
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-white);
+}
+
+.buyer-tag.b2g { background: var(--color-primary-blue); }
+.buyer-tag.b2b { background: var(--color-accent-yellow); color: var(--color-gray-900); }
+.buyer-tag.d2c { background: var(--color-primary-blue-dark); }
+
+.buyer-icon {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-gray-100);
+  border-radius: var(--radius-md);
+}
+
+.buyer-card h3 {
+  font-size: var(--font-size-lg);
+  color: var(--color-gray-900);
+  margin-bottom: var(--spacing-sm);
+}
+
+.buyer-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.buyer-card li {
+  font-size: var(--font-size-sm);
+  color: var(--color-gray-600);
+  padding: var(--spacing-xs) 0;
+  border-bottom: 1px solid var(--color-gray-100);
+}
+
+.buyer-card li:last-child {
+  border-bottom: none;
+}
+
+/* Metrics */
+.metrics-section {
+  background: var(--color-white);
+}
+
+.metrics-box {
+  background: var(--gradient-blue-deep);
+  border-radius: var(--radius-xl);
+  padding: var(--spacing-xl);
+}
+
+.metrics-box h2 {
+  text-align: center;
+  color: var(--color-white);
+  font-size: var(--font-size-2xl);
+  margin-bottom: var(--spacing-lg);
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spacing-md);
+}
+
+.metric-item {
+  text-align: center;
+  padding: var(--spacing-md);
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.metric-icon {
+  margin-bottom: var(--spacing-sm);
+}
+
+.metric-value {
+  font-size: var(--font-size-3xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-white);
+  margin-bottom: var(--spacing-xs);
+}
+
+.metric-label {
+  font-size: var(--font-size-sm);
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Comparison */
+.comparison-section {
+  background: var(--color-gray-50);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .users-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .buyers-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .metrics-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .users-grid,
+  .metrics-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .metric-value {
+    font-size: var(--font-size-2xl);
+  }
+}
